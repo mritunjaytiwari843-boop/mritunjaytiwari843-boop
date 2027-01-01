@@ -1,4 +1,4 @@
-# 🟥 MRITUNJAY Tiwari 🟥
+# 🟥 MRITUNJAY  🟥
 
 <p align="center">
   <p align="center">
