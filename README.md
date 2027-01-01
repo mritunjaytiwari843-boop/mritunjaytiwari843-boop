@@ -3,9 +3,9 @@
 
 <p align="center">
   <img
-    src="./Neon%20Portrait%20with%20Windswept%20Hair%281%29.gif"
+    src="./Neon%20Portrait%20with%20Windswept%20Hair.gif"
     width="100%"
-    alt="Neon Portrait with Windswept Hair.gif"
+    alt="Mritunjay animated neon profile"
   />
 </p>
 
