@@ -1,6 +1,11 @@
 # 🟥 MRITUNJAY Tiwari 🟥
 
 <p align="center">
+  <p align="center">
+  <img src="./mritunjay-reference-style-animated-banner.gif"
+       width="100%"
+       alt="Mritunjay Animated Pixel Art Banner">
+</p>
 
 **B.TECH CSE (AI & ML) | WEB DEVELOPER | CREATIVE CODER**
 
