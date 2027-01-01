@@ -1,7 +1,7 @@
 # Hi there! 👋
 <p align="center">
   <img
-    src="./mritunjay-linkedin-neon-avatar.gif"
+    src="./mritunjay-neon-avatar-fixed.gif"
     alt="Mritunjay Tiwari Animated Neon Avatar"
     width="280"
   />
