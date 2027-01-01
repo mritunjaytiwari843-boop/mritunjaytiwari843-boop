@@ -1,55 +1,61 @@
-# Hi there! 👋
-<p align="center">
-  <img
-    src="./mritunjay-neon-avatar.gif"
-    alt="Mritunjay Tiwari Animated Neon Avatar"
-    width="280"
-  />
-</p>
+&lt;p align="center"&gt;
+  &lt;img src='./mritunjay-pixel-build.gif' width='100%' alt='Mritunjay pixel-art animated profile banner'&gt;
+&lt;/p&gt;
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF0040&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;B.Tech+CSE+AI+%26+ML+Student;Web+Developer+%7C+WordPress+Enthusiast;Always+learning+and+building!)
+&lt;h1 align="center"&gt;🟥 MRITUNJAY 🟥&lt;/h1&gt;
 
----
+&lt;p align="center"&gt;&lt;code&gt;🟥 ⬛ 🟥 🟥 ⬛ ⬛ 🟥 ⬛ 🟥 ⬛ ⬛ 🟥 ⬛ 🟥 ⬛&lt;/code&gt;&lt;/p&gt;
 
-## 🚀 About Me
-
-I'm **Mritunjay Tiwari**, a **B.Tech CSE (AI & ML)** student at **Lovely Professional University**, currently in my **3rd semester** with a **TGPA of 8.44**.
+**B.Tech CSE (AI &amp; ML) Student at Lovely Professional University — 3rd Semester**
 
 ---
 
-## 🎯 Focus Areas
+### 🟥 About Me
 
-| Web Development | WordPress |
-|:---:|:---:|
-| Python | JavaScript |
-| HTML | CSS |
-
----
-
-## 🌐 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF0040?style=for-the-badge&logo=firefox&logoColor=white)](https://mritunjaytiwari843-boop.github.io/portfolio_mritunjay/#home)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF0040?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mritunjay-tiwari-b54748386/)
-[![GitHub](https://img.shields.io/badge/GitHub-FF0040?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mritunjaytiwari843-boop)
+| 🟥 Field | 🟥 Details |
+|:---|:---|
+| 🎓 Course | B.Tech CSE (AI & ML) |
+| 🏫 University | Lovely Professional University (LPU) |
+| 📅 Semester | 3rd Semester |
+| 📊 TGPA | 8.44 |
 
 ---
 
-## 📊 GitHub Stats
+### 🟥 Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mritunjaytiwari843-boop&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=FF0040&icon_color=FF0040&text_color=FFFFFF)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mritunjaytiwari843-boop&theme=chartreuse-dark&background=0d1117&ring=FF0040&fire=FF0040&currStreakLabel=FF0040)
-
----
-
-## 🚀 Projects
-
-| Project | Description |
-|---------|-------------|
-| [campousconnect1211](https://github.com/mritunjaytiwari843-boop/campousconnect1211) | Campus connectivity project |
-| [portfolio_mritunjaytiwari](https://github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari) | Personal portfolio website |
-| [smart-waste-management](https://github.com/mritunjaytiwari843-boop/smart-waste-management) | Smart waste management system |
+| 🟥 | 🟥 | 🟥 | 🟥 | 🟥 |
+|:---:|:---:|:---:|:---:|:---:|
+| `HTML` | `CSS` | `JavaScript` | `Python` | `WordPress` |
 
 ---
 
-⭐️ From [Mritunjay Tiwari](https://github.com/mritunjaytiwari843-boop)
+### 🟥 Projects
+
+| 🟥 Project | 🔗 Repository |
+|:---|:---|
+| 🏫 campousconnect1211 | [github.com/mritunjaytiwari843-boop/campousconnect1211](https://github.com/mritunjaytiwari843-boop/campousconnect1211) |
+| 💼 portfolio_mritunjaytiwari | [github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari](https://github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari) |
+| ♻️ smart-waste-management | [github.com/mritunjaytiwari843-boop/smart-waste-management](https://github.com/mritunjaytiwari843-boop/smart-waste-management) |
+
+---
+
+### 🟥 Connect With Me
+
+| 🟥 Platform | 🔗 Link |
+|:---|:---|
+| 🌐 Portfolio | [mritunjaytiwari843-boop.github.io/portfolio_mritunjay](https://mritunjaytiwari843-boop.github.io/portfolio_mritunjay/#home) |
+| 💼 LinkedIn | [linkedin.com/in/mritunjay-tiwari-b54748386](https://www.linkedin.com/in/mritunjay-tiwari-b54748386/) |
+
+---
+
+### 🟥 GitHub Stats
+
+&lt;p align="center"&gt;
+  &lt;img src="https://github-readme-stats.vercel.app/api?username=mritunjaytiwari843-boop&amp;show_icons=true&amp;theme=chartreuse-dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=FF0040&amp;icon_color=FF0040&amp;text_color=FFFFFF" alt="GitHub Stats"&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;
+  &lt;img src="https://github-readme-streak-stats.herokuapp.com/?user=mritunjaytiwari843-boop&amp;theme=chartreuse-dark&amp;background=0d1117&amp;ring=FF0040&amp;fire=FF0040&amp;currStreakLabel=FF0040" alt="GitHub Streak"&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;&lt;code&gt;🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥&lt;/code&gt;&lt;/p&gt;
