@@ -1,8 +1,14 @@
 # 🟥 MRITUNJAY 🟥
 
+
 <p align="center">
-  <img src="./avatar.png" width="170" alt="Mritunjay profile avatar">
+  <img
+    src="./Neon%20Portrait%20with%20Windswept%20Hair%281%29.gif"
+    width="100%"
+    alt="Mritunjay animated neon profile with windswept hair"
+  />
 </p>
+
 
 <p align="center">
   <strong>B.TECH CSE (AI & ML) | WEB DEVELOPER | CREATIVE CODER</strong><br>
