@@ -14,6 +14,11 @@
 *Turning ideas into interactive web experiences.*
 
 ---
+<p align="center">
+  <img src="./mritunjay-animated-profile-sections.gif"
+       width="100%"
+       alt="Animated Profile Sections">
+</p>
 
 ## 🟥 ABOUT ME
 
