@@ -4,7 +4,7 @@
 <p align="center">
   <img
     src="./Neon%20Portrait%20with%20Windswept%20Hair.gif"
-    width="100%"
+    width="420"
     alt="Mritunjay animated neon profile"
   />
 </p>
