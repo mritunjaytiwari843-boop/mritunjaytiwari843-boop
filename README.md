@@ -1,61 +1,61 @@
-&lt;p align="center"&gt;
-  &lt;img src='./mritunjay-pixel-build.gif' width='100%' alt='Mritunjay pixel-art animated profile banner'&gt;
-&lt;/p&gt;
+# 🟥 MRITUNJAY Tiwari 🟥
 
-&lt;h1 align="center"&gt;🟥 MRITUNJAY 🟥&lt;/h1&gt;
+<p align="center">
 
-&lt;p align="center"&gt;&lt;code&gt;🟥 ⬛ 🟥 🟥 ⬛ ⬛ 🟥 ⬛ 🟥 ⬛ ⬛ 🟥 ⬛ 🟥 ⬛&lt;/code&gt;&lt;/p&gt;
+**B.TECH CSE (AI & ML) | WEB DEVELOPER | CREATIVE CODER**
 
-**B.Tech CSE (AI &amp; ML) Student at Lovely Professional University — 3rd Semester**
+`🟥` `⬛` `🟥` `🟥` `⬛` `🟥` `⬛` `🟥` `🟥` `⬛` `🟥`
+
+*Turning ideas into interactive web experiences.*
 
 ---
 
-### 🟥 About Me
+## 🟥 ABOUT ME
 
-| 🟥 Field | 🟥 Details |
-|:---|:---|
+| Field | Details |
+|---|---|
 | 🎓 Course | B.Tech CSE (AI & ML) |
-| 🏫 University | Lovely Professional University (LPU) |
-| 📅 Semester | 3rd Semester |
+| 🏫 University | Lovely Professional University |
+| 📚 Semester | 3rd Semester |
 | 📊 TGPA | 8.44 |
 
 ---
 
-### 🟥 Tech Stack
+## 🟥 TECH STACK
 
-| 🟥 | 🟥 | 🟥 | 🟥 | 🟥 |
+| HTML | CSS | JavaScript | Python | WordPress |
 |:---:|:---:|:---:|:---:|:---:|
-| `HTML` | `CSS` | `JavaScript` | `Python` | `WordPress` |
+| 🟥 | 🟥 | 🟥 | 🟥 | 🟥 |
 
 ---
 
-### 🟥 Projects
+## 🟥 PROJECTS
 
-| 🟥 Project | 🔗 Repository |
-|:---|:---|
-| 🏫 campousconnect1211 | [github.com/mritunjaytiwari843-boop/campousconnect1211](https://github.com/mritunjaytiwari843-boop/campousconnect1211) |
-| 💼 portfolio_mritunjaytiwari | [github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari](https://github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari) |
-| ♻️ smart-waste-management | [github.com/mritunjaytiwari843-boop/smart-waste-management](https://github.com/mritunjaytiwari843-boop/smart-waste-management) |
-
----
-
-### 🟥 Connect With Me
-
-| 🟥 Platform | 🔗 Link |
-|:---|:---|
-| 🌐 Portfolio | [mritunjaytiwari843-boop.github.io/portfolio_mritunjay](https://mritunjaytiwari843-boop.github.io/portfolio_mritunjay/#home) |
-| 💼 LinkedIn | [linkedin.com/in/mritunjay-tiwari-b54748386](https://www.linkedin.com/in/mritunjay-tiwari-b54748386/) |
+| Project | Description |
+|---|---|
+| [🏫 Campus Connect](https://github.com/mritunjaytiwari843-boop/campousconnect1211) | Campus connectivity project |
+| [💼 Portfolio](https://github.com/mritunjaytiwari843-boop/portfolio_mritunjaytiwari) | Personal portfolio website |
+| [♻️ Smart Waste Management](https://github.com/mritunjaytiwari843-boop/smart-waste-management) | Smart waste management system |
 
 ---
 
-### 🟥 GitHub Stats
+## 🟥 CONNECT WITH ME
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api?username=mritunjaytiwari843-boop&amp;show_icons=true&amp;theme=chartreuse-dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=FF0040&amp;icon_color=FF0040&amp;text_color=FFFFFF" alt="GitHub Stats"&gt;
-&lt;/p&gt;
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF0040?style=for-the-badge&logo=firefox&logoColor=white)](https://mritunjaytiwari843-boop.github.io/portfolio_mritunjay/#home)
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-streak-stats.herokuapp.com/?user=mritunjaytiwari843-boop&amp;theme=chartreuse-dark&amp;background=0d1117&amp;ring=FF0040&amp;fire=FF0040&amp;currStreakLabel=FF0040" alt="GitHub Streak"&gt;
-&lt;/p&gt;
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FF0040?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mritunjay-tiwari-b54748386/)
 
-&lt;p align="center"&gt;&lt;code&gt;🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥⬛🟥&lt;/code&gt;&lt;/p&gt;
+---
+
+## 🟥 GITHUB STATS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mritunjaytiwari843-boop&show_icons=true&theme=dark&bg_color=0d1117&title_color=FF0040&icon_color=FF0040&text_color=FFFFFF&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mritunjaytiwari843-boop&theme=dark&background=0d1117&ring=FF0040&fire=FF0040&currStreakLabel=FF0040)
+
+---
+
+`🟥 ⬛ 🟥 ⬛ 🟥 ⬛ 🟥 ⬛ 🟥 ⬛ 🟥`
+
+**Thanks for visiting my profile! ⭐**
+
